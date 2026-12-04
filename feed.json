@@ -2,6 +2,119 @@
   "schemaVersion": 1,
   "articles": [
     {
+      "id": "quatro-misterios-de-leonida",
+      "date": "2026-12-04",
+      "guide": true,
+      "type": [
+        "Guia de exploração",
+        "Exploration guide"
+      ],
+      "title": [
+        "Quatro mistérios de GTA VI para investigar em Leonida",
+        "Four GTA VI mysteries to investigate across Leonida"
+      ],
+      "summary": [
+        "Um monumento em Manifest Canyon, uma casa em Belville, torres no Monte Kalaga e uma porta em Dalton Island. Veja onde começar e quais pistas já deram resultado.",
+        "A monument in Manifest Canyon, a house in Belville, towers on Mount Kalaga, and a door on Dalton Island. Here’s where to start and which clues have led somewhere."
+      ],
+      "image": "https://drebraga.github.io/rota-leonida-noticias/capas/editorial-leonida.png",
+      "illustration": true,
+      "paragraphs": [
+        [
+          "Leonida esconde investigações que começam longe das missões principais. Algumas já levaram a descobertas que você pode reproduzir. Outras ainda rendem teorias. Abaixo estão quatro pontos de partida para explorar por conta própria.",
+          "Leonida is home to investigations that begin away from the main missions. Some have led to discoveries you can reproduce. Others are still generating theories. Here are four places to begin exploring."
+        ],
+        [
+          "Procure o Monument of Leonidan Supremacy, em Manifest Canyon, no condado de Kelly. Quatro esculturas de cavalos cercam a coluna. Observe os sinais nas peças e use o WAiNK do celular do jogo para registrar o monumento.",
+          "Find the Monument of Leonidan Supremacy in Manifest Canyon, Kelly County. Four horse sculptures surround the column. Look at the markings and use the in-game phone’s WAiNK app to scan the monument.",
+          [
+            "1. Os Quatro Cavaleiros",
+            "1. The Four Horsemen"
+          ]
+        ],
+        [
+          "Em Belville, no condado de Leonard, procure uma casa térrea à venda, com garagem, cerca branca e duas palmeiras. A fachada lembra a fotografia encontrada no Lil’ Probe’Inn de San Andreas: The Definitive Edition. Tente a garagem durante o dia, quando a interação foi relatada.",
+          "In Belville, Leonard County, look for a single-story house for sale, with a garage, white fence, and two palms. Its exterior resembles the photo found in the Lil’ Probe’Inn in San Andreas: The Definitive Edition. Try the garage during daylight, when the interaction has been reported.",
+          [
+            "2. A casa da fotografia",
+            "2. The house in the photograph"
+          ]
+        ],
+        [
+          "Siga para o Parque Nacional do Monte Kalaga, no norte de Lummox. As primeiras pistas estão nas torres Switchback e Kalaga. Depois, procure a Stone Hills Tower perto do cume e a Moreau Tower na área atingida pelo incêndio.",
+          "Head to Mount Kalaga National Park in northern Lummox. The first clues are at Switchback and Kalaga towers. Then look for Stone Hills Tower near the summit and Moreau Tower in the burned area.",
+          [
+            "3. O Homem que Plana",
+            "3. The Gliding Man"
+          ]
+        ],
+        [
+          "Na Dalton Island, procure a escultura dourada conhecida como Big Entrance e desça a escadaria. O acesso leva a uma área subterrânea que pode ser explorada antes de chegar à porta fechada.",
+          "On Dalton Island, find the golden sculpture known as Big Entrance and head down the stairs. The passage leads into an underground area you can explore before reaching the closed door.",
+          [
+            "4. A porta de Dalton Island",
+            "4. The Dalton Island door"
+          ]
+        ],
+        [
+          "Pare aqui se quiser investigar sozinho. A seguir estão as combinações já encontradas e o que os jogadores relataram nos locais.",
+          "Stop here if you want to investigate on your own. The next sections give the combinations already found and what players have reported at the locations.",
+          [
+            "Aviso de spoilers: soluções e descobertas a seguir",
+            "Spoiler warning: solutions and discoveries ahead"
+          ]
+        ],
+        [
+          "Depois de concluir o Capítulo 2, use equipamento de mergulho para alcançar a instalação da Burg Industries a oeste da Mile Zero Air Station. Fotografe o e-mail de Zanda Burg no computador. Faça o mesmo com a mensagem de Marcus Fielding na área dos funcionários da Poppers, em Watson Bay. Com as duas fotos registradas, vá à Evergreen Cabin na margem oeste do lago Tallaloko e use 7304 no teclado do segundo andar. Os dígitos vêm do Blanco Memorial, da Big Entrance, do sino do anfiteatro de Tallaloko e do monumento de Manifest Canyon. A sala contém a Tallaloko Knife e uma caixa de objetos valiosos.",
+          "After completing Chapter 2, use dive gear to reach the Burg Industries facility west of Mile Zero Air Station. Photograph Zanda Burg’s email on the computer. Do the same with Marcus Fielding’s message in the staff area of Poppers in Watson Bay. With both photos recorded, go to Evergreen Cabin on the west shore of Lake Tallaloko and enter 7304 on the upstairs keypad. The digits come from Blanco Memorial, Big Entrance, the Tallaloko amphitheater bell, and the Manifest Canyon monument. Inside are the Tallaloko Knife and a lockbox of valuables.",
+          [
+            "A combinação da Evergreen Cabin",
+            "The Evergreen Cabin combination"
+          ]
+        ],
+        [
+          "Na garagem de Belville, um painel reúne pistas de alguém que acredita viver em uma simulação. As anotações dão outro sentido a comportamentos familiares de um videogame, como personagens muito parecidos e veículos que somem. O achado fecha a busca pela casa da foto, mas a identidade da pessoa que montou o painel continua em aberto.",
+          "In the Belville garage, a board collects clues from someone who believes they live in a simulation. The notes recast familiar video game behavior, such as lookalike characters and disappearing vehicles. This discovery solves the search for the house from the photo, while the identity of the person behind the board remains open.",
+          [
+            "O que há na garagem",
+            "What’s in the garage"
+          ]
+        ],
+        [
+          "Na cabine da Stone Hills Tower, procure o papel roxo com a combinação 69185 e use-a no galpão ao pé da torre para ler mais um diário. A Pizza Fria reúne relatos de interferência no rádio de Moreau Tower por volta das 22h no jogo. Trate o horário como uma pista para testar. Ainda não há um encontro conclusivo com a figura descrita nos registros.",
+          "In the Stone Hills Tower lookout, find the purple note with 69185 and use that combination on the shed below to read another log. Pizza Fria collected reports of radio interference at Moreau Tower around 10 p.m. in-game. Treat that time as a clue to test. There is still no conclusive encounter with the figure in the logs.",
+          [
+            "Os diários e o rádio de Moreau",
+            "The logs and the Moreau radio"
+          ]
+        ],
+        [
+          "A Big Entrance já fornece um dos dígitos do quebra-cabeça da Evergreen Cabin. A porta subterrânea é outra linha da investigação. Há relatos sobre partes do mosaico que se iluminam conforme a posição do personagem, mas nenhuma sequência reproduzível foi documentada para abrir a porta nas fontes consultadas.",
+          "Big Entrance already supplies one digit for the Evergreen Cabin puzzle. The underground door is another thread. There are reports that parts of the mosaic light up depending on where the character stands, but the sources consulted did not document a reproducible sequence to open the door.",
+          [
+            "O que ainda falta em Dalton Island",
+            "What remains unresolved on Dalton Island"
+          ]
+        ]
+      ],
+      "source": "Pizza Fria · reportagem original",
+      "href": "https://pizzafria.ig.com.br/listas/gta-vi-4-misterios-intrigantes-encontrar/",
+      "moreSources": [
+        {
+          "label": "PC Gamer · investigação em Belville",
+          "href": "https://www.pcgamer.com/games/grand-theft-auto/the-5-year-long-mystery-of-the-ufo-house-has-finally-been-solved-in-gta-6-but-one-npc-knows-too-much/"
+        },
+        {
+          "label": "Leonida Waypoint · Evergreen Cabin",
+          "href": "https://leonidawaypoint.com/guides/tallaloko-secret-room"
+        },
+        {
+          "label": "GTA HUB · os quatro monumentos",
+          "href": "https://gta-hub.eu/en/gta6/news/gta-6-four-horsemen-code-7304-evergreen-cabin-tallaloko"
+        }
+      ]
+    },
+    {
       "id": "encontro-paranormal",
       "date": "2026-12-04",
       "type": [
@@ -45,7 +158,8 @@
       ],
       "image": "https://drebraga.github.io/rota-leonida-noticias/capas/editorial-paranormal.jpg",
       "illustration": true,
-      "spoilerFree": true
+      "spoilerFree": true,
+      "guide": true
     },
     {
       "id": "rockstar-bastidores-mundo-aberto",
@@ -155,7 +269,8 @@
         ]
       ],
       "illustration": true,
-      "featured": true
+      "featured": true,
+      "guide": true
     },
     {
       "id": "patch-930-087-001",
