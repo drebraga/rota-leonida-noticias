@@ -1,0 +1,472 @@
+{
+  "schemaVersion": 1,
+  "articles": [
+    {
+      "id": "rockstar-bastidores-mundo-aberto",
+      "date": "2026-12-03",
+      "reporting": true,
+      "type": [
+        "Reportagem",
+        "Reporting"
+      ],
+      "image": "data/news/lancamento.jpg",
+      "title": [
+        "Rockstar revela como Leonida ganha vida em GTA VI",
+        "Rockstar explains how Leonida comes to life in GTA VI"
+      ],
+      "summary": [
+        "O diretor de mundo aberto explicou ao TechRadar como rotinas e histórias de bastidores dão vida aos personagens de Leonida.",
+        "The open-world design director told TechRadar how routines and unseen backstories bring Leonida’s characters to life."
+      ],
+      "paragraphs": [
+        [
+          "Em comentários publicados pelo TechRadar em 3 de dezembro, Steven Messinger, diretor sênior de design de mundo aberto, explicou que a Rockstar definiu histórias de fundo para diversos lugares e situações de GTA VI. Essas histórias orientam os comportamentos que o jogador encontra durante a exploração.",
+          "In comments published by TechRadar on December 3, senior open-world design director Steven Messinger explained that Rockstar created backstories for many places and situations in GTA VI. Those backstories inform what players encounter as they explore."
+        ],
+        [
+          "Nas bases de gangues, por exemplo, os personagens seguem rotinas e desempenham funções próprias. O estúdio definiu como essas atividades se conectam, mesmo que o jogador veja apenas pequenos trechos de cada uma.",
+          "Gang compounds are one example. Characters follow routines and have their own roles. The team worked out how those activities fit together even though a player may only see brief glimpses of them."
+        ],
+        [
+          "A equipe também desenvolveu um sistema de áudio dinâmico para diálogos e efeitos do ambiente. A ideia é que detalhes de comportamento e som ajudem cada lugar a ter personalidade própria.",
+          "The team also developed a dynamic audio system for dialogue and environmental effects. Both sound and character behavior help give individual locations their own identity.",
+          [
+            "O som de Leonida",
+            "The sound of Leonida"
+          ]
+        ],
+        [
+          "O vice-presidente de áudio Alastair MacGregor detalhou um ponto desse trabalho em outro texto do TechRadar. O estúdio gravou sons de ambientes reais e criou um sistema para simular como o volume e a propagação dos diálogos mudam conforme o espaço. Isso complementa o trabalho de dar rotinas próprias aos personagens.",
+          "In a separate TechRadar report, audio vice president Alastair MacGregor explained that the studio recorded real environments and built a system to model how dialogue volume and propagation change with the space. It complements the work on character routines.",
+          [
+            "Como o áudio muda com o ambiente",
+            "How sound changes with space"
+          ]
+        ],
+        [
+          "Na animação, o desafio também era tornar a exploração rápida e responsiva. Mike Jones, diretor de animação de jogabilidade, explicou que a equipe buscou essa agilidade mantendo a sensação de peso dos movimentos, num ritmo diferente do usado em Red Dead Redemption 2.",
+          "Gameplay animation director Mike Jones said the team wanted movement to feel fast and responsive while retaining a sense of physical weight. That called for a different pace from Red Dead Redemption 2.",
+          [
+            "O ritmo da exploração",
+            "The pace of exploration"
+          ]
+        ]
+      ],
+      "source": "TechRadar Gaming",
+      "href": "https://www.techradar.com/gaming/gta-6-dev-says-its-complex-world-design-is-like-this-big-machine-is-always-running-even-when-players-arent-there-our-gang-compounds-have-a-complex-drug-network-weve-fully-mapped-out",
+      "moreSources": [
+        {
+          "label": "TechRadar · Design de áudio",
+          "href": "https://www.techradar.com/gaming/we-built-an-entirely-new-system-for-this-game-to-capture-dialogue-dynamic-range-and-model-how-it-propagates-through-space-gta-6-dev-explains-the-intricacies-of-leonidas-sound-design-that-creates-a-sense-of-deep-immersion"
+        },
+        {
+          "label": "TechRadar · Animação e movimento",
+          "href": "https://www.techradar.com/gaming/traversal-is-far-more-fluid-than-anything-weve-achieved-before-gta-6-dev-explains-how-leonida-demanded-faster-pacing-in-our-world-of-realism-compared-to-red-dead-redemption-2s-appropriate-slower-heartbeat"
+        }
+      ]
+    },
+    {
+      "id": "map-controls",
+      "date": "2026-12-03",
+      "type": [
+        "Versão inicial do app",
+        "Initial app version"
+      ],
+      "image": "data/leonida-route-icon.png",
+      "title": [
+        "Conheça a versão inicial do Rota Leonida",
+        "Introducing the first version of Leonida Route"
+      ],
+      "paragraphs": [
+        [
+          "O Rota Leonida reúne um mapa interativo de GTA VI, um guia de missões secundárias e eventos, notícias e playlists. Esta é a versão inicial em teste, com interface em português e inglês.",
+          "Leonida Route brings together an interactive GTA VI map, a guide to side missions and events, news, and playlists. This is the first version in testing, with a Portuguese and English interface."
+        ],
+        [
+          "Na aba Mapa, a lupa encontra pontos pelo nome e o menu de filtros permite escolher quais categorias aparecem. Os nomes das regiões mudam com o zoom. Abra um marcador para ver a ficha e registrar o que já concluiu.",
+          "On the Map tab, search for places by name and use filters to choose which categories appear. Region names change with zoom. Open a marker to view its details and track completion.",
+          [
+            "Como explorar o mapa",
+            "How to explore the map"
+          ]
+        ],
+        [
+          "A aba Missões organiza estranhos, eventos e outros objetivos por capítulo. A descrição fica recolhida até ser revelada. Os pontos de início cadastrados podem ser abertos diretamente no mapa.",
+          "The Missions tab groups strangers, events, and other objectives by chapter. Descriptions stay collapsed until revealed. Listed starting points can open directly on the map.",
+          [
+            "Missões e spoilers",
+            "Missions and spoilers"
+          ]
+        ],
+        [
+          "O mapa do Android vem no pacote e funciona offline. Em Mais, é possível exportar e importar as marcações. A aba Notícias consulta um feed independente, enquanto links das playlists são abertos no Spotify.",
+          "The Android map is bundled for offline use. Progress can be exported and imported in More. News comes from a separate feed, while playlist links open in Spotify.",
+          [
+            "O que fica no aparelho",
+            "What stays on your device"
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "patch-930-087-001",
+      "date": "2026-11-30",
+      "patch": true,
+      "version": "930.087.001",
+      "type": [
+        "Patch do jogo",
+        "Game patch"
+      ],
+      "title": [
+        "Patch 930.087.001 corrige bloqueios na história",
+        "Patch 930.087.001 fixes story progression blockers"
+      ],
+      "paragraphs": [
+        [
+          "As notas para PS5 e Xbox Series X|S destacam correções de missões principais e opcionais que podiam ficar indisponíveis ou travar o progresso.",
+          "The PS5 and Xbox Series X|S notes highlight fixes for main and optional missions that could become unavailable or block progress."
+        ],
+        [
+          "A Rockstar também corrigiu travamentos, telas pretas, problemas de áudio e clima e uma falha de taxa de quadros ao retomar o jogo no Xbox.",
+          "Rockstar also addressed crashes, black screens, audio and weather issues, and a frame rate problem after resuming the game on Xbox."
+        ],
+        [
+          "Para quem usa o mapa para completar desafios, o patch corrige saltos acrobáticos que podiam falhar no registro e impedir o desbloqueio da recompensa. As linhas de rota e os destinos exibidos pelo GPS também receberam correções.",
+          "For players tracking challenges, the patch fixes stunt jumps that could fail to register and prevent the reward from unlocking. GPS routes and displayed destinations also received fixes."
+        ],
+        [
+          "Além dos bloqueios de missão, as notas citam uma falha no Capítulo 3 que impedia a troca de personagem depois de Missing Tourists. A Rockstar também corrigiu o desaparecimento do marcador de It’s a Date. Para um caso específico em Fully Catered, no qual a missão podia aparecer duas vezes, a atualização permite resolver a duplicação reiniciando o jogo.",
+          "Beyond mission blockers, the notes cover a Chapter 3 issue that prevented character switching after Missing Tourists. Rockstar also fixed the missing map marker for It’s a Date. For a specific Fully Catered issue that could show the mission twice, restarting the game now clears the duplication.",
+          [
+            "Missões e troca de personagem",
+            "Missions and character switching"
+          ]
+        ],
+        [
+          "O patch trata problemas em que o relógio do jogo deixava de avançar ou o clima mudava rápido demais. Também há ajustes nas atividades de tiro, sinuca, minigolfe e pesca, além de correções no comportamento de policiais e no cálculo do nível de procurado.",
+          "The patch addresses cases where the in-game clock stopped advancing or weather changed too quickly. It also fixes issues in shooting ranges, pool, mini golf and fishing, along with police behavior and how wanted levels are applied.",
+          [
+            "Exploração e atividades",
+            "Exploration and activities"
+          ]
+        ],
+        [
+          "As notas registram ajustes em texturas de estrada, sombras e reflexos, além de casos de veículos surgindo de repente ou atravessando o chão. No telefone do jogo, a Rockstar corrigiu uma falha que fazia todos os aplicativos aparecerem como indisponíveis.",
+          "The notes cover road textures, shadows and reflections, along with vehicles appearing abruptly or falling through the ground. On the in-game phone, Rockstar fixed an issue that made every app appear unavailable.",
+          [
+            "Imagem, veículos e interface",
+            "Visuals, vehicles and interface"
+          ]
+        ],
+        [
+          "As notas separam as correções gerais dos ajustes específicos do Xbox, incluindo o desempenho ao retomar o jogo. Para quem acompanha o progresso no mapa, as mudanças nos saltos acrobáticos são as mais diretamente ligadas ao registro de atividades. As notas da atualização de lançamento documentam as correções anteriores.",
+          "The notes distinguish general fixes from Xbox-specific changes, including performance after resuming the game. For map users tracking progress, the stunt jump changes are the ones most directly related to registering activities. The launch update notes document the earlier round of fixes.",
+          [
+            "Quais problemas cada patch cobre",
+            "Which issues each patch covers"
+          ]
+        ]
+      ],
+      "source": "Rockstar Support",
+      "href": "https://support.rockstargames.com/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s",
+      "moreSources": [
+        {
+          "label": "Rockstar Support · Atualização de lançamento",
+          "href": "https://support.rockstargames.com/articles/sN5pEdFYZdlvijKXd6xpJ/grand-theft-auto-vi-launch-updates-ps5-xbox-series-x-or-s"
+        }
+      ]
+    },
+    {
+      "id": "patch-23-nov",
+      "date": "2026-11-23",
+      "patch": true,
+      "type": [
+        "Patch do jogo",
+        "Game patch"
+      ],
+      "title": [
+        "Atualização de lançamento corrige salvamento automático",
+        "Launch update fixes autosave"
+      ],
+      "paragraphs": [
+        [
+          "A atualização de 23 de novembro para PS5 e Xbox Series X|S corrige uma falha no salvamento automático, reduz casos de travamento e resolve situações em que o clima ficava muito tempo sem mudar.",
+          "The November 23 update for PS5 and Xbox Series X|S fixes an autosave issue, addresses crashes and resolves cases where the weather stayed the same for too long."
+        ],
+        [
+          "Também foram corrigidas chamadas telefônicas que deixavam de aparecer e podiam interromper o avanço da história ou o acesso a missões. As notas citam ainda uma correção para quem não conseguia perder o nível de procurado.",
+          "Phone calls that failed to trigger could interrupt story progression or stop missions from unlocking. The notes also describe a fix for players who could not shake their wanted level."
+        ],
+        [
+          "A lista também inclui duas correções de atividades. Uma libera o uso da barra de levantamento terra na academia quando a interação falhava. A outra corrige casos em que o parceiro deixava de entregar bolsas necessárias para vender itens a receptadores.",
+          "The list also includes two activity fixes. One restores access to the gym’s deadlift bar when the interaction failed. The other addresses partners failing to hand over bags needed to sell items to fences.",
+          [
+            "Academia e venda de itens",
+            "Gym and selling items"
+          ]
+        ],
+        [
+          "Essa atualização concentra as primeiras correções de estabilidade e progresso. A publicação de 30 de novembro detalha uma rodada posterior, incluindo correções para saltos acrobáticos e para as indicações do GPS. As duas listas ajudam a identificar em qual versão cada problema foi tratado.",
+          "This update covers the first stability and progression fixes. The November 30 notes detail a subsequent round, including fixes to stunt jumps and GPS guidance. The two lists help identify which version addressed each issue.",
+          [
+            "O que chegou no patch seguinte",
+            "What arrived in the next patch"
+          ]
+        ]
+      ],
+      "source": "Rockstar Support",
+      "href": "https://support.rockstargames.com/articles/sN5pEdFYZdlvijKXd6xpJ/grand-theft-auto-vi-launch-updates-ps5-xbox-series-x-or-s",
+      "moreSources": [
+        {
+          "label": "Rockstar Support · Patch de 30 de novembro",
+          "href": "https://support.rockstargames.com/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s"
+        }
+      ]
+    },
+    {
+      "id": "lancamento",
+      "date": "2026-11-19",
+      "type": [
+        "Jogo",
+        "Game"
+      ],
+      "image": "data/news/lancamento.jpg",
+      "title": [
+        "Grand Theft Auto VI já está disponível",
+        "Grand Theft Auto VI is now available"
+      ],
+      "paragraphs": [
+        [
+          "Grand Theft Auto VI foi lançado mundialmente para PlayStation 5 e Xbox Series X|S em 19 de novembro.",
+          "Grand Theft Auto VI launched worldwide for PlayStation 5 and Xbox Series X|S on November 19."
+        ],
+        [
+          "No anúncio de lançamento, a Rockstar indica a página oficial do jogo para explorar os personagens e Leonida. O site também reúne a galeria de lançamento, materiais sobre a trilha sonora e versões para impressão da capa e do mapa.",
+          "The launch announcement points to the official site to explore the characters and Leonida. It also brings together the launch gallery, soundtrack features, and printable versions of the cover art and map."
+        ],
+        [
+          "A história acompanha Jason e Lucia depois que um golpe dá errado. O anúncio situa a trama em Leonida, com Vice City como uma das regiões apresentadas nos materiais oficiais. A Rockstar pediu que jogadores evitem revelar eventos da história para quem ainda está começando.",
+          "The story follows Jason and Lucia after a job goes wrong. The announcement sets it in Leonida, with Vice City among the regions featured in the official material. Rockstar asked players to avoid spoiling key story events for people just getting started.",
+          [
+            "Jason e Lucia",
+            "Jason and Lucia"
+          ]
+        ],
+        [
+          "A galeria reúne imagens de Vice City e de outros locais. Para quem quer conhecer a música do jogo, o site separa a trilha, a seleção musical e algumas rádios. A Rockstar também disponibilizou a arte de capa e o mapa de Leonida em versões para impressão.",
+          "The gallery features images from Vice City and other locations. For players interested in the music, the site separates the score, soundtrack and selected radio stations. Rockstar also made printable versions of the cover art and Leonida map available.",
+          [
+            "O que explorar no site oficial",
+            "What to explore on the official site"
+          ]
+        ],
+        [
+          "A galeria oficial tem uma versão dedicada às imagens divulgadas no período de lançamento. Ela permite explorar o material visual de Vice City e dos arredores por conta própria, além das capturas exibidas no anúncio.",
+          "The official site has a gallery dedicated to screenshots released around launch, with more views of Vice City and the surrounding areas beyond the images in the announcement.",
+          [
+            "Galeria de lançamento",
+            "Launch gallery"
+          ]
+        ]
+      ],
+      "source": "Rockstar Newswire",
+      "href": "https://www.rockstargames.com/newswire/article/39akk424a9oo53/grand-theft-auto-vi-now-available",
+      "moreSources": [
+        {
+          "label": "Rockstar Newswire · Galeria",
+          "href": "https://www.rockstargames.com/newswire/article/39ak81277255o9/explore-the-grand-theft-auto-vi-launch-gallery"
+        }
+      ]
+    },
+    {
+      "id": "trailer",
+      "date": "2026-10-15",
+      "type": [
+        "Vídeo",
+        "Video"
+      ],
+      "image": "data/news/trailer.jpg",
+      "title": [
+        "O trailer de lançamento destaca Jason e Lucia",
+        "The launch trailer spotlights Jason and Lucia"
+      ],
+      "paragraphs": [
+        [
+          "A Rockstar publicou o trailer de lançamento em 15 de outubro. O vídeo acompanha Jason e Lucia, cuja história passa por um golpe que dá errado e os arrasta para uma conspiração em Leonida.",
+          "Rockstar released the launch trailer on October 15. It follows Jason and Lucia after a job goes wrong and draws them into a conspiracy across Leonida."
+        ],
+        [
+          "A música em destaque é “Flower in a Hurricane”, da dupla Justice, com Tame Impala, SZA e King Gizzard & the Lizard Wizard. Justice também assina a trilha original do jogo.",
+          "The trailer features “Flower in a Hurricane” by Justice with Tame Impala, SZA and King Gizzard & the Lizard Wizard. Justice also composed the game’s original score."
+        ],
+        [
+          "O trailer apresenta a relação de Jason e Lucia quando a situação dos dois muda. O golpe que abre a premissa do jogo os envolve numa conspiração que vai além de Vice City, e os dois precisam contar um com o outro enquanto atravessam Leonida.",
+          "The trailer introduces Jason and Lucia’s relationship as their circumstances change. The job at the heart of the game’s premise pulls them into a conspiracy that reaches beyond Vice City, forcing them to rely on each other across Leonida.",
+          [
+            "O que o vídeo apresenta",
+            "What the trailer shows"
+          ]
+        ],
+        [
+          "Além de fazer parte do trailer, a faixa foi anunciada como single e incluída em Grand Theft Auto VI: The Album. O Newswire distingue essa coletânea da trilha original do jogo, também assinada por Justice.",
+          "Alongside its trailer debut, the song was announced as a single and included on Grand Theft Auto VI: The Album. The Newswire distinguishes that compilation from the game’s original score, which is also by Justice.",
+          [
+            "A faixa também saiu separadamente",
+            "The track was also released separately"
+          ]
+        ],
+        [
+          "A Rockstar descreve a trilha composta por Justice como adaptativa. As composições acompanham formas diferentes de explorar Leonida e o andamento da história de Jason e Lucia. O anúncio também cita prévias de rádios e singles na seção de música do site oficial.",
+          "Rockstar describes Justice’s score as adaptive, with compositions responding to different ways players explore Leonida and progress through Jason and Lucia’s story. The announcement also points to radio previews and singles on the official music page.",
+          [
+            "A trilha durante o jogo",
+            "The score in the game"
+          ]
+        ]
+      ],
+      "source": "Rockstar Newswire",
+      "href": "https://www.rockstargames.com/newswire/article/517572321a549a/watch-the-grand-theft-auto-vi-launch-trailer",
+      "moreSources": [
+        {
+          "label": "Rockstar Newswire · Trilha original",
+          "href": "https://www.rockstargames.com/newswire/article/39ak8a12395591/grand-theft-auto-vi-original-score-by-justice"
+        }
+      ]
+    },
+    {
+      "id": "ign-ciclo-rockstar",
+      "date": "2026-12-01",
+      "type": [
+        "Reportagem",
+        "Reporting"
+      ],
+      "reporting": true,
+      "unconfirmed": true,
+      "title": [
+        "IGN comenta a estratégia da Rockstar depois de GTA VI",
+        "IGN discusses Rockstar’s strategy after GTA VI"
+      ],
+      "paragraphs": [
+        [
+          "O IGN Daily Fix repercutiu a apuração de Jason Schreier sobre o que a Rockstar pode fazer depois de GTA VI. O assunto é como aproveitar a base técnica e o trabalho já feito para reduzir o intervalo até futuros projetos.",
+          "IGN Daily Fix covered Jason Schreier’s reporting on what Rockstar might do after GTA VI, including how the studio could build on existing technology and production work to shorten the gap between future projects."
+        ],
+        [
+          "A comparação é com a geração do PlayStation 2, quando GTA III, Vice City e San Andreas foram lançados em poucos anos. A reportagem discute uma estratégia de produção, sem anunciar um título, uma expansão específica ou uma data.",
+          "The comparison is to the PlayStation 2 era, when GTA III, Vice City and San Andreas arrived within a few years. The reporting discusses a production strategy, with no announcement of a title, specific expansion or date.",
+          [
+            "O que está em discussão",
+            "What is being discussed"
+          ]
+        ]
+      ],
+      "source": "IGN Daily Fix",
+      "href": "https://www.youtube.com/watch?v=S4_0eVqti4E"
+    },
+    {
+      "id": "album-deluxe",
+      "date": "2026-11-23",
+      "type": [
+        "Oficial · Música",
+        "Official · Music"
+      ],
+      "image": "data/news/album.jpg",
+      "title": [
+        "A edição deluxe da trilha chega com 23 faixas extras",
+        "The deluxe soundtrack adds 23 bonus tracks"
+      ],
+      "paragraphs": [
+        [
+          "A Rockstar anunciou que Grand Theft Auto VI: The Album (Deluxe Edition) já está nas principais plataformas de streaming, com 23 faixas adicionais.",
+          "Rockstar announced that Grand Theft Auto VI: The Album (Deluxe Edition) is available on major streaming services with 23 additional tracks."
+        ],
+        [
+          "A seleção extra inclui contribuições de The Dare, Slayyyter, Denzel Curry, HEALTH e Power Trip. O anúncio também destaca uma colaboração entre Real Dimez e Sexyy Red.",
+          "The bonus set includes contributions from The Dare, Slayyyter, Denzel Curry, HEALTH and Power Trip. The announcement also highlights a collaboration between Real Dimez and Sexyy Red.",
+          [
+            "Quem aparece na edição",
+            "Who appears on the deluxe edition"
+          ]
+        ],
+        [
+          "A coletânea original foi apresentada com 34 músicas, incluindo faixas de Playboi Carti, Lana Del Rey e JENNIE. A Rockstar também anunciou para 11 de dezembro a trilha original composta por Justice, em um lançamento separado da coletânea e da edição deluxe.",
+          "Rockstar introduced the original compilation with 34 songs, including tracks by Playboi Carti, Lana Del Rey, and JENNIE. The studio also announced December 11 for the original score by Justice, a separate release from the compilation and its deluxe edition.",
+          [
+            "Coletânea, deluxe e trilha original",
+            "Compilation, deluxe edition, and original score"
+          ]
+        ]
+      ],
+      "source": "Rockstar Newswire",
+      "href": "https://www.rockstargames.com/newswire/article/178ok8411a55o5/grand-theft-auto-vi-the-album-deluxe-edition",
+      "moreSources": [
+        {
+          "label": "Rockstar Newswire · Álbum original",
+          "href": "https://www.rockstargames.com/newswire/article/k4a8955a93o747/grand-theft-auto-vi-the-album-now-available"
+        }
+      ]
+    },
+    {
+      "id": "pc-gamesbeat",
+      "date": "2026-11-18",
+      "type": [
+        "Rumor · PC",
+        "Rumor · PC"
+      ],
+      "reporting": true,
+      "rumor": true,
+      "unconfirmed": true,
+      "title": [
+        "GamesBeat aponta início de 2027 para a versão de PC",
+        "GamesBeat reports an early 2027 PC window"
+      ],
+      "paragraphs": [
+        [
+          "O GamesBeat publicou que a versão de PC estaria planejada para o primeiro trimestre de 2027. A matéria, atualizada em 18 de novembro, atribui a informação a quatro fontes do setor familiarizadas com os planos do estúdio.",
+          "GamesBeat reported that the PC version was planned for the first quarter of 2027. The article, updated on November 18, attributed the information to four industry sources familiar with the studio’s plans."
+        ],
+        [
+          "O intervalo é uma janela citada pela reportagem, sujeita a mudanças. A Rockstar divulgou o lançamento de novembro para PS5 e Xbox Series X|S. Esta matéria ainda não traz uma data oficial para PC.",
+          "The reported window is subject to change. Rockstar announced the November release for PS5 and Xbox Series X|S. This report does not establish an official PC date.",
+          [
+            "O que foi confirmado",
+            "What has been confirmed"
+          ]
+        ]
+      ],
+      "source": "GamesBeat",
+      "href": "https://gamesbeat.com/grand-theft-auto-vis-pc-release-is-slated-for-q1-2027/"
+    },
+    {
+      "id": "online-bloomberg",
+      "date": "2026-10-14",
+      "type": [
+        "Rumor · Online",
+        "Rumor · Online"
+      ],
+      "reporting": true,
+      "rumor": true,
+      "unconfirmed": true,
+      "title": [
+        "Bloomberg aponta 2027 como expectativa para o modo online",
+        "Bloomberg reports a 2027 expectation for online play"
+      ],
+      "paragraphs": [
+        [
+          "Em uma reportagem sobre os bastidores do desenvolvimento, Jason Schreier, da Bloomberg, citou 2027 como a previsão para o componente online de GTA VI.",
+          "In a report on the development of GTA VI, Bloomberg’s Jason Schreier cited 2027 as the expected window for the game’s online component."
+        ],
+        [
+          "A publicação apresenta uma expectativa apurada. Ela não confirma mês, dia, plataformas ou detalhes de funcionamento do multiplayer.",
+          "The story presents an expectation from reporting. It does not confirm a month, date, platforms or how the multiplayer component will work.",
+          [
+            "O que segue em aberto",
+            "What remains open"
+          ]
+        ]
+      ],
+      "source": "Bloomberg",
+      "href": "https://bloomberg.com/features/2026-grand-theft-auto-6-making-of"
+    }
+  ]
+}
