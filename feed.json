@@ -2,6 +2,52 @@
   "schemaVersion": 1,
   "articles": [
     {
+      "id": "encontro-paranormal",
+      "date": "2026-12-04",
+      "type": [
+        "Guia sem spoilers",
+        "Spoiler-free guide"
+      ],
+      "title": [
+        "Você já teve um encontro paranormal em GTA VI?",
+        "Have you had a paranormal encounter in GTA VI?"
+      ],
+      "summary": [
+        "Uma estrada de terra a leste de Port Gellhorn esconde um encontro noturno. Veja como encontrar o começo da missão.",
+        "A dirt road east of Port Gellhorn hides a nighttime encounter. Here’s how to find the start of the mission."
+      ],
+      "paragraphs": [
+        [
+          "O melhor jeito de descobrir esse mistério é fazer um desvio. A partir do Capítulo 2, pegue uma estrada rural de Kelly County, a leste de Port Gellhorn, e procure o ponto indicado perto do Starlet Motel.",
+          "The best way to discover this mystery is to take a detour. From Chapter 2 onward, take a rural road in Kelly County, east of Port Gellhorn, and look near the marked spot by the Starlet Motel."
+        ],
+        [
+          "Vá à noite, de preferência de madrugada. Se nada aparecer, experimente voltar em outro horário da noite e dar uma volta pelas estradas de terra próximas. Há relatos de que o encontro pode começar em pontos diferentes dessa área.",
+          "Go at night, ideally in the early hours. If nothing appears, try returning at another nighttime hour and checking nearby dirt roads. The encounter has been reported at different spots in this area.",
+          [
+            "Quando ir",
+            "When to go"
+          ]
+        ],
+        [
+          "O botão abaixo do título abre o ponto inicial no mapa do Rota Leonida. A partir dali, vale observar a estrada e descobrir o resto dentro do jogo.",
+          "The button below the headline opens the starting point on the Rota Leonida map. From there, watch the road and discover the rest in the game."
+        ]
+      ],
+      "mapPoint": "wiki:mission:ufo",
+      "source": "PC Gamer",
+      "href": "https://www.pcgamer.com/games/grand-theft-auto-6/gta-6-alien-ufo-location/",
+      "moreSources": [
+        {
+          "label": "GTABase · guia completo com spoilers",
+          "href": "https://www.gtabase.com/gta-6/strangers/ufo-abduction"
+        }
+      ],
+      "image": "https://drebraga.github.io/rota-leonida-noticias/capas/editorial-paranormal.jpg",
+      "illustration": true,
+      "spoilerFree": true
+    },
+    {
       "id": "rockstar-bastidores-mundo-aberto",
       "date": "2026-12-03",
       "reporting": true,
@@ -9,7 +55,7 @@
         "Reportagem",
         "Reporting"
       ],
-      "image": "data/news/lancamento.jpg",
+      "image": "https://drebraga.github.io/rota-leonida-noticias/capas/editorial-leonida.png",
       "title": [
         "Rockstar revela como Leonida ganha vida em GTA VI",
         "Rockstar explains how Leonida comes to life in GTA VI"
@@ -63,7 +109,8 @@
           "label": "TechRadar · Animação e movimento",
           "href": "https://www.techradar.com/gaming/traversal-is-far-more-fluid-than-anything-weve-achieved-before-gta-6-dev-explains-how-leonida-demanded-faster-pacing-in-our-world-of-realism-compared-to-red-dead-redemption-2s-appropriate-slower-heartbeat"
         }
-      ]
+      ],
+      "illustration": true
     },
     {
       "id": "map-controls",
@@ -72,7 +119,7 @@
         "Versão inicial do app",
         "Initial app version"
       ],
-      "image": "data/leonida-route-icon.png",
+      "image": "https://drebraga.github.io/rota-leonida-noticias/capas/editorial-litoral.png",
       "title": [
         "Conheça a versão inicial do Rota Leonida",
         "Introducing the first version of Leonida Route"
@@ -106,7 +153,9 @@
             "What stays on your device"
           ]
         ]
-      ]
+      ],
+      "illustration": true,
+      "featured": true
     },
     {
       "id": "patch-930-087-001",
@@ -230,7 +279,7 @@
         "Jogo",
         "Game"
       ],
-      "image": "data/news/lancamento.jpg",
+      "image": "https://drebraga.github.io/rota-leonida-noticias/capas/editorial-lancamento.jpg",
       "title": [
         "Grand Theft Auto VI já está disponível",
         "Grand Theft Auto VI is now available"
@@ -276,7 +325,8 @@
           "label": "Rockstar Newswire · Galeria",
           "href": "https://www.rockstargames.com/newswire/article/39ak81277255o9/explore-the-grand-theft-auto-vi-launch-gallery"
         }
-      ]
+      ],
+      "illustration": true
     },
     {
       "id": "trailer",
@@ -285,7 +335,7 @@
         "Vídeo",
         "Video"
       ],
-      "image": "data/news/trailer.jpg",
+      "image": "https://drebraga.github.io/rota-leonida-noticias/capas/editorial-trailer.jpg",
       "title": [
         "O trailer de lançamento destaca Jason e Lucia",
         "The launch trailer spotlights Jason and Lucia"
@@ -331,7 +381,8 @@
           "label": "Rockstar Newswire · Trilha original",
           "href": "https://www.rockstargames.com/newswire/article/39ak8a12395591/grand-theft-auto-vi-original-score-by-justice"
         }
-      ]
+      ],
+      "illustration": true
     },
     {
       "id": "ign-ciclo-rockstar",
@@ -361,7 +412,9 @@
         ]
       ],
       "source": "IGN Daily Fix",
-      "href": "https://www.youtube.com/watch?v=S4_0eVqti4E"
+      "href": "https://www.youtube.com/watch?v=S4_0eVqti4E",
+      "image": "https://drebraga.github.io/rota-leonida-noticias/capas/editorial-estrategia.jpg",
+      "illustration": true
     },
     {
       "id": "album-deluxe",
@@ -370,7 +423,7 @@
         "Oficial · Música",
         "Official · Music"
       ],
-      "image": "data/news/album.jpg",
+      "image": "https://drebraga.github.io/rota-leonida-noticias/capas/editorial-trilha.png",
       "title": [
         "A edição deluxe da trilha chega com 23 faixas extras",
         "The deluxe soundtrack adds 23 bonus tracks"
@@ -404,7 +457,8 @@
           "label": "Rockstar Newswire · Álbum original",
           "href": "https://www.rockstargames.com/newswire/article/k4a8955a93o747/grand-theft-auto-vi-the-album-now-available"
         }
-      ]
+      ],
+      "illustration": true
     },
     {
       "id": "pc-gamesbeat",
@@ -435,11 +489,13 @@
         ]
       ],
       "source": "GamesBeat",
-      "href": "https://gamesbeat.com/grand-theft-auto-vis-pc-release-is-slated-for-q1-2027/"
+      "href": "https://gamesbeat.com/grand-theft-auto-vis-pc-release-is-slated-for-q1-2027/",
+      "image": "https://drebraga.github.io/rota-leonida-noticias/capas/editorial-pc.jpg",
+      "illustration": true
     },
     {
       "id": "online-bloomberg",
-      "date": "2026-10-14",
+      "date": "2026-12-04",
       "type": [
         "Rumor · Online",
         "Rumor · Online"
@@ -448,25 +504,53 @@
       "rumor": true,
       "unconfirmed": true,
       "title": [
-        "Bloomberg aponta 2027 como expectativa para o modo online",
-        "Bloomberg reports a 2027 expectation for online play"
+        "GTA VI Online em 2027? O que se sabe sobre as datas",
+        "GTA VI Online in 2027? What we know about the dates"
       ],
       "paragraphs": [
         [
-          "Em uma reportagem sobre os bastidores do desenvolvimento, Jason Schreier, da Bloomberg, citou 2027 como a previsão para o componente online de GTA VI.",
-          "In a report on the development of GTA VI, Bloomberg’s Jason Schreier cited 2027 as the expected window for the game’s online component."
+          "Até 4 de dezembro, o anúncio de lançamento da Rockstar informa a estreia de GTA VI em 19 de novembro para PS5 e Xbox Series X|S. O comunicado não fornece um calendário para o multiplayer do novo jogo.",
+          "As of December 4, Rockstar’s launch announcement lists the November 19 release of GTA VI on PS5 and Xbox Series X|S. It gives no schedule for the new game’s multiplayer."
         ],
         [
-          "A publicação apresenta uma expectativa apurada. Ela não confirma mês, dia, plataformas ou detalhes de funcionamento do multiplayer.",
-          "The story presents an expectation from reporting. It does not confirm a month, date, platforms or how the multiplayer component will work.",
+          "2027 é a janela citada por Jason Schreier em uma reportagem da Bloomberg. Uma produção posterior da Bloomberg Originals falou em cerca de um ano após a estreia do jogo base. Isso apontaria para perto do fim de 2027, mas continua sendo uma estimativa, sem dia ou mês confirmado.",
+          "Jason Schreier’s Bloomberg reporting pointed to 2027. A later Bloomberg Originals segment described a wait of about a year after the base game. That would suggest a window near the end of 2027, but remains an estimate with no confirmed day or month.",
           [
-            "O que segue em aberto",
-            "What remains open"
+            "De onde vem a previsão de 2027",
+            "Where the 2027 estimate comes from"
+          ]
+        ],
+        [
+          "A data de 3 de dezembro de 2026 saiu de uma comparação feita por fãs com o intervalo entre GTA V e o GTA Online original. A data passou sem o lançamento. Março de 2027 apareceu em uma imagem que imitava um comunicado da Rockstar, sem anúncio correspondente no Newswire.",
+          "December 3, 2026 came from fans comparing the gap between GTA V and the original GTA Online. The date passed without a release. March 2027 appeared in an image styled like a Rockstar statement, with no corresponding announcement on the Newswire.",
+          [
+            "Dezembro e março: por que essas datas circularam",
+            "Why December and March dates circulated"
           ]
         ]
       ],
       "source": "Bloomberg",
-      "href": "https://bloomberg.com/features/2026-grand-theft-auto-6-making-of"
+      "href": "https://bloomberg.com/features/2026-grand-theft-auto-6-making-of",
+      "image": "https://drebraga.github.io/rota-leonida-noticias/capas/editorial-online.jpg",
+      "illustration": true,
+      "summary": [
+        "2027 aparece em reportagens, mas a Rockstar ainda não anunciou uma data. Veja de onde saíram as previsões que circulam.",
+        "Reports point to 2027, but Rockstar has yet to announce a date. Here’s where the circulating predictions came from."
+      ],
+      "moreSources": [
+        {
+          "label": "Rockstar Newswire · anúncio de lançamento",
+          "href": "https://www.rockstargames.com/newswire/article/39akk424a9oo53/grand-theft-auto-vi-now-available"
+        },
+        {
+          "label": "VICE · contexto sobre a previsão de 2027",
+          "href": "https://www.vice.com/en/article/how-long-will-gta-6-online-take-to-come-out/"
+        },
+        {
+          "label": "Six Star Gaming · verificação das datas",
+          "href": "https://www.sixstargaming.com/news/gta-6-online-did-not-launch-on-december-3-the-date-was-fan-math-not-a-rockstar-a"
+        }
+      ]
     }
   ]
 }
