@@ -240,37 +240,57 @@
       ],
       "paragraphs": [
         [
-          "O Rota Leonida reúne um mapa interativo de GTA VI, um guia de missões secundárias e eventos, notícias e playlists. Esta é a versão inicial em teste, com interface em português e inglês.",
-          "Leonida Route brings together an interactive GTA VI map, a guide to side missions and events, news, and playlists. This is the first version in testing, with a Portuguese and English interface."
+          "O Rota Leonida é um companheiro para explorar Leonida e acompanhar o que você já fez em GTA VI. A versão em teste reúne mapa interativo, missões, Wiki, notícias e playlists, com interface em português e inglês.",
+          "Leonida Route is a companion for exploring Leonida and keeping track of your progress in GTA VI. The test version brings together an interactive map, missions, a wiki, news, and playlists, with an interface in Portuguese and English."
         ],
         [
-          "Na aba Mapa, a lupa encontra pontos pelo nome e o menu de filtros permite escolher quais categorias aparecem. Os nomes das regiões mudam com o zoom. Abra um marcador para ver a ficha e registrar o que já concluiu.",
-          "On the Map tab, search for places by name and use filters to choose which categories appear. Region names change with zoom. Open a marker to view its details and track completion.",
+          "Na aba Mapa, a lupa busca pontos pelo nome. O botão de filtros, à direita, abre a lista de categorias com um campo próprio de pesquisa. Toque em um marcador para ver a ficha, marcar como concluído ou destacar sua categoria. A engrenagem do mapa reúne os controles de zoom, modo noturno, tamanho dos ícones e visibilidade dos concluídos.",
+          "On the Map tab, the magnifying glass searches for places by name. The filter button on the right opens the category list with its own search field. Tap a marker to see its details, mark it complete, or highlight its category. The map's gear menu contains zoom, night mode, icon size, and completed-marker visibility controls.",
           [
-            "Como explorar o mapa",
-            "How to explore the map"
+            "Explore o mapa",
+            "Explore the map"
           ]
         ],
         [
-          "A aba Missões organiza estranhos, eventos e outros objetivos por capítulo. A descrição fica recolhida até ser revelada. Os pontos de início cadastrados podem ser abertos diretamente no mapa.",
-          "The Missions tab groups strangers, events, and other objectives by chapter. Descriptions stay collapsed until revealed. Listed starting points can open directly on the map.",
+          "A aba Missões reúne as principais, Estranhos e Doidos e eventos aleatórios por capítulo. Use a busca para encontrar uma missão e toque no nome para abrir a ficha. O texto da história fica atrás de Mostrar spoiler. Quando houver um ponto cadastrado, a ficha também permite abri-lo no mapa.",
+          "The Missions tab groups main missions, Strangers & Freaks, and random events by chapter. Search for a mission and tap its name to open its details. Story summaries stay behind Show spoiler. When a location is available, you can open it on the map from the mission details.",
           [
-            "Missões e spoilers",
-            "Missions and spoilers"
+            "Acompanhe as missões",
+            "Track missions"
           ]
         ],
         [
-          "O mapa do Android vem no pacote e funciona offline. Em Mais, é possível exportar e importar as marcações. A aba Notícias consulta um feed independente, enquanto links das playlists são abertos no Spotify.",
-          "The Android map is bundled for offline use. Progress can be exported and imported in More. News comes from a separate feed, while playlist links open in Spotify.",
+          "Na Wiki, você pode procurar veículos, armas e personagens, abrir fichas com imagens e consultar os dados cadastrados. Nas fichas de veículos e armas, as variantes que já têm ponto no mapa trazem o botão Ver no mapa. Os perfis dos personagens apresentam seu contexto e suas relações com os outros.",
+          "In the Wiki, you can search for vehicles, weapons, and characters, open detail cards with images, and browse the available information. Vehicle and weapon variants with mapped locations offer a Show on map button. Character profiles focus on their backgrounds and relationships.",
           [
-            "O que fica no aparelho",
-            "What stays on your device"
+            "Consulte a Wiki",
+            "Browse the Wiki"
+          ]
+        ],
+        [
+          "No Android, o mapa vem no aplicativo e está disponível offline nesta versão de teste. As marcações ficam no aparelho. Na engrenagem no topo de Notícias, você pode trocar o idioma ou reiniciar os concluídos. O reinício pede confirmação por texto e salva uma cópia local que pode ser recuperada em Restaurar último backup.",
+          "On Android, the map is bundled with the app and is available offline in this test version. Your progress is stored on the device. Use the gear at the top of News to change your language or reset completed items. Resetting requires typed confirmation and saves a local copy that you can recover with Restore last backup.",
+          [
+            "Progresso e backup local",
+            "Progress and local backup"
+          ]
+        ],
+        [
+          "A aba Notícias reúne guias, atualizações e reportagens em um feed que pode receber novas matérias entre versões do app. Use as badges no topo para filtrar a lista. Na aba Playlists, os links levam às seleções das rádios no Spotify.",
+          "The News tab brings together guides, updates, and reporting in a feed that can receive new stories between app releases. Use the chips at the top to filter the list. The Playlists tab links to radio playlists on Spotify.",
+          [
+            "Notícias e playlists",
+            "News and playlists"
           ]
         ]
       ],
       "illustration": true,
       "featured": true,
-      "guide": true
+      "guide": true,
+      "summary": [
+        "Veja como usar o mapa, acompanhar missões, consultar a Wiki e recuperar suas marcações no Rota Leonida.",
+        "Learn how to use the map, track missions, browse the Wiki, and recover your progress in Leonida Route."
+      ]
     },
     {
       "id": "patch-930-087-001",
