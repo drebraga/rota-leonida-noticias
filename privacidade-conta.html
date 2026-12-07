@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Política de Privacidade do Rota Leonida</title>
+  <style>
+    body { max-width: 46rem; margin: 2rem auto; padding: 0 1.25rem; font: 1rem/1.65 system-ui, sans-serif; }
+    h1, h2 { line-height: 1.2; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Política de Privacidade do Rota Leonida</h1>
+    <p>Esta política se aplica ao aplicativo Android Rota Leonida (<code>local.leonida.mapa</code>) na versão com conta e sincronização. A equipe responsável pelo Rota Leonida atende pelo e-mail <a href="mailto:bragagamesdev@gmail.com">bragagamesdev@gmail.com</a>.</p>
+
+    <h2>Login obrigatório</h2>
+    <p><strong>Você precisa entrar em uma conta para usar o aplicativo Android e acessar o mapa.</strong> Entre com e-mail e senha ou use sua conta Google. A primeira autenticação requer conexão com a internet. Você pode consultar esta política e solicitar informações ou a exclusão da sua conta sem estar conectado ao app.</p>
+    <p>Depois de entrar, você pode usar as funções do mapa disponíveis offline enquanto a sessão estiver ativa no aparelho. Cada marcação ou desmarcação é salva no dispositivo. Quando houver conexão, o app envia as alterações pendentes à API da sua conta. Marcações de instalações antigas feitas sem conta permanecem separadas do progresso da conta.</p>
+
+    <h2>Conta e sincronização</h2>
+    <p>Para criar e autenticar a conta, o serviço trata seu nome, e-mail, identificador de usuário e informações de sessão. O nome aparece no perfil do app. No cadastro por e-mail, o Supabase Auth recebe a senha para autenticar você e a armazena como um hash. Se você usar o Google, ele autentica a conta e fornece ao serviço de autenticação informações de identidade, como o identificador, o e-mail e os dados básicos do perfil autorizados na tela de login. O Rota Leonida não recebe sua senha do Google.</p>
+    <p>A API associa à sua conta os identificadores dos pontos marcados como concluídos e das operações de sincronização. Isso permite recuperar o progresso em outro aparelho e evitar duplicação em reenvios. O acesso à API usa HTTPS. O banco e os backups mantidos pelo Supabase são criptografados em repouso. O Android protege os tokens e o progresso armazenado pelo app com criptografia e uma chave do Android Keystore. Dados técnicos da conexão, como o IP, podem constar dos registros dos prestadores de serviço.</p>
+
+    <h2>Finalidades e bases legais</h2>
+    <p>Usamos os dados da conta para cadastrar e autenticar você, liberar o acesso ao app e manter o progresso associado à sua conta. Tratamos os dados necessários para prestar esses recursos nos termos do art. 7º, V, da LGPD. Dados técnicos podem ser tratados para proteger o serviço e prevenir abusos, e os dados necessários para atender obrigações legais e pedidos de titulares podem ser tratados para essas finalidades. O app não vende dados pessoais nem usa seu progresso para publicidade.</p>
+
+    <h2>Prestadores e serviços externos</h2>
+    <p>O Supabase fornece autenticação e armazenamento. O Google participa quando você escolhe entrar com sua conta Google. Para carregar notícias, o app consulta conteúdo publicado no GitHub Pages. Links para serviços externos, como o Spotify, são abertos no serviço de destino e sujeitos às políticas dele. Esses prestadores podem processar dados fora do Brasil. Quando houver transferência internacional sob nossa responsabilidade, ela deve seguir os mecanismos previstos na LGPD e na regulamentação da ANPD.</p>
+
+    <h2>Retenção e exclusão</h2>
+    <p>Os dados de conta e as marcações sincronizadas ficam disponíveis enquanto a conta estiver ativa. A exclusão remove a conta e o progresso associado do banco ativo. Registros técnicos e cópias de segurança dos prestadores podem seguir ciclos próprios de retenção, assim como dados que precisem ser preservados por obrigação legal. Você pode limpar o armazenamento do app pelo Android.</p>
+
+    <h2 id="excluir-conta">Como solicitar a exclusão da conta</h2>
+    <p>No Rota Leonida, entre na conta e abra <strong>Configurações → Excluir conta</strong>. O app pede sua senha do Rota Leonida ou uma nova confirmação pelo Google, conforme o tipo de conta. Se estiver sem acesso ao app, solicite a exclusão pelo e-mail <a href="mailto:bragagamesdev@gmail.com?subject=Exclus%C3%A3o%20de%20conta%20do%20Rota%20Leonida">bragagamesdev@gmail.com</a>, informando o e-mail usado na conta. Podemos pedir informações adicionais para verificar a titularidade. Nunca envie sua senha por e-mail.</p>
+
+    <h2>Seus direitos pela LGPD</h2>
+    <p>Você pode pedir confirmação de tratamento, acesso e correção de dados, informações sobre compartilhamento e, nas hipóteses legais, portabilidade, anonimização, bloqueio, eliminação ou oposição. Quando o tratamento se basear em consentimento, você pode revogá-lo. Use o e-mail <a href="mailto:bragagamesdev@gmail.com">bragagamesdev@gmail.com</a> para exercer esses direitos. Você também pode encaminhar uma petição à Autoridade Nacional de Proteção de Dados (ANPD).</p>
+  </main>
+</body>
+</html>
